@@ -1,0 +1,147 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+    color: beige;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.fundo {
+    background-color: rgb(64, 155, 230);
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+    padding: 15px;
+}
+
+.card {
+    width: 300px;
+    background: rgb(83, 56, 56);
+    border-radius: 14px;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.card p {
+    padding: 18px 12px;
+    font-size: 1.2em;
+    margin: 0;
+}
+
+footer p {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+h2{
+    color: black;
+}
+
+.Esportes{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+    padding: 15px;
+}
+
+.Entretenimento{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+    padding: 15px;
+}
+
+.Musica{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+    padding: 15px;  
+}
+
+h2{
+    text-align: center;
+    margin: 20px ;
+    background-color: #000000;
+    color: white;
+    border-radius: 10px;
+}
+
+.card {
+    width: 300px;
+    background: rgb(83, 56, 56);
+    border-radius: 14px;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Área do texto cresce e empurra o botão pra baixo */
+.card p {
+    padding: 18px 12px;
+    font-size: 1.2em;
+    margin: 0;
+    flex-grow: 1;
+}
+
+/* Estilo do botão Leia Mais */
+.card a {
+    display: block;
+    text-align: right;
+    padding: 10px 14px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #e0e0e0;      /* COR MAIS CLARA */
+}
+
+/* Quando passar o mouse */
+.card a:hover {
+    color: #ffffff;
+}
